@@ -1,3 +1,5 @@
+import java.util.Locale;
+
 /**
  * Driver program for the Student Management System.
  * Demonstrates the Student and Course classes and processes an array of students.
@@ -50,7 +52,7 @@ public class Main {
         course.addStudent(students[5], 7); // invalid index, handled gracefully
         System.out.print(course);
         System.out.println("Highest-credit student: " + course.highestCreditStudent());
-        System.out.printf("Course average GPA: %.2f%n", course.courseAverageGPA());
+        System.out.printf(Locale.US, "Course average GPA: %.2f%n", course.courseAverageGPA());
 
         printHeader("5. Student array processing");
         System.out.println("Top student (highest GPA): " + getTopStudent(students));

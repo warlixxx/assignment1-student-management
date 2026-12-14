@@ -1,9 +1,11 @@
+import java.util.Locale;
+
 /**
  * Represents a university student with basic academic information.
  * All fields are private and accessed only through getters/setters,
  * which validate input to keep the object in a consistent state.
  */
-public class Student {
+public final class Student {
 
     /** Minimum GPA required for honors status. */
     private static final double HONORS_THRESHOLD = 3.5;
@@ -114,7 +116,7 @@ public class Student {
 
     @Override
     public String toString() {
-        return String.format("Student[id=%s, name=%s, major=%s, GPA=%.2f, credits=%d, honors=%s]",
+        return String.format(Locale.US, "Student[id=%s, name=%s, major=%s, GPA=%.2f, credits=%d, honors=%s]",
                 id, name, major, gpa, credits, isHonors() ? "yes" : "no");
     }
 
