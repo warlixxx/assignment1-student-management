@@ -1,8 +1,10 @@
+import java.util.Locale;
+
 /**
  * Represents a course that contains a fixed-size array of students.
  * Course "has-a" collection of Student objects (composition).
  */
-public class Course {
+public final class Course {
 
     private String courseName;
     private String instructor;
@@ -122,7 +124,7 @@ public class Course {
     @Override
     public String toString() {
         StringBuilder sb = new StringBuilder();
-        sb.append(String.format("Course: %s | Instructor: %s | Enrolled: %d/%d | Avg GPA: %.2f%n",
+        sb.append(String.format(Locale.US, "Course: %s | Instructor: %s | Enrolled: %d/%d | Avg GPA: %.2f%n",
                 courseName, instructor, getEnrolledCount(), students.length, courseAverageGPA()));
         for (int i = 0; i < students.length; i++) {
             sb.append("  [").append(i).append("] ")
