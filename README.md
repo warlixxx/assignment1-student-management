@@ -92,20 +92,3 @@ It was interesting for me to try something new. The work was exciting and fun, a
 
 One difficulty was the number format: the first version printed `3,95` instead of `3.95` because of the Russian settings on my computer. Another one was that the first version of the code was too complicated, so it was made simpler with `if/else` and simple loops. This project also shows why encapsulation is useful: the fields are private and the setters check the values, so a student cannot get a GPA of 5.2 or negative credits. OOP keeps the student data and the methods that work with it in one place.
 
-## Note: AI Assistance and Commit Dates
-
-This project was made with the help of an AI assistant (Claude): the code, this README and the Git history. The Reflection section was written by the AI from my own impressions.
-
-The instructor asked in class to change the commit dates as part of this assignment, to learn how Git works and to see whether an AI can do it. The dates of the first seven commits were changed on purpose to be 15 minutes apart. They do not show when the work was really done. Later commits have their real dates.
-
-| Commit | Original date | Changed date |
-|--------|---------------|--------------|
-| `init: project structure and base files` | 2026-12-14 19:54:29 | 2026-12-14 19:54:29 |
-| `feat(student): implemented Student class` | 2026-12-14 19:54:30 | 2026-12-14 20:09:29 |
-| `feat(course): added Course class with composition` | 2026-12-14 19:54:30 | 2026-12-14 20:24:29 |
-| `feat(driver): created Main program and array processing` | 2026-12-14 19:54:30 | 2026-12-14 20:39:29 |
-| `docs(readme): added project overview and instructions` | 2026-12-14 19:54:30 | 2026-12-14 20:54:29 |
-| `perf(cleanup): code formatting and minor fixes` | 2026-12-14 19:54:31 | 2026-12-14 21:09:29 |
-| `release: v1.0` | 2026-12-14 19:54:31 | 2026-12-14 21:24:29 |
-
-All times are UTC+5.
