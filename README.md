@@ -88,11 +88,13 @@ Total credits: 300
 
 ## E. Reflection
 
-TODO: what I learned, what was difficult, why encapsulation and OOP are useful.
+It was interesting for me to try something new. The work was exciting and fun, and I enjoyed seeing how classes, objects and arrays work together in one program. I also tried Git, GitHub and IntelliJ IDEA together, and that was a cool experience.
+
+One difficulty was the number format: the first version printed `3,95` instead of `3.95` because of the Russian settings on my computer. Another one was that the first version of the code was too complicated, so it was made simpler with `if/else` and simple loops. This project also shows why encapsulation is useful: the fields are private and the setters check the values, so a student cannot get a GPA of 5.2 or negative credits. OOP keeps the student data and the methods that work with it in one place.
 
 ## Note: AI Assistance and Commit Dates
 
-This project was made with the help of an AI assistant (Claude): the code, this README and the Git history.
+This project was made with the help of an AI assistant (Claude): the code, this README and the Git history. The Reflection section was written by the AI from my own impressions.
 
 The instructor asked in class to change the commit dates as part of this assignment, to learn how Git works and to see whether an AI can do it. The dates of the first seven commits were changed on purpose to be 15 minutes apart. They do not show when the work was really done. Later commits have their real dates.
 
