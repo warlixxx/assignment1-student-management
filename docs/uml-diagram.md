@@ -20,7 +20,7 @@ classDiagram
         -String instructor
         -Student[] students
         +Course(courseName, instructor, size)
-        +addStudent(Student s, int index) boolean
+        +addStudent(Student s, int index)
         +courseAverageGPA() double
         +highestCreditStudent() Student
         +toString() String
